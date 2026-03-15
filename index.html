@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<title>Ficha de Gestão de Caso Social</title>
+
+<style>
+
+body{
+font-family: Arial;
+background:#eef2f7;
+margin:0;
+}
+
+header{
+background:#2c3e50;
+color:white;
+padding:20px;
+text-align:center;
+font-size:22px;
+}
+
+.container{
+max-width:1000px;
+margin:30px auto;
+background:white;
+padding:30px;
+border-radius:8px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.section{
+margin-bottom:30px;
+}
+
+.section h2{
+color:#2c3e50;
+border-left:5px solid #3498db;
+padding-left:10px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+}
+
+.full{
+grid-column:1/3;
+}
+
+label{
+font-weight:bold;
+}
+
+select,input,textarea{
+width:100%;
+padding:8px;
+margin-top:5px;
+border-radius:4px;
+border:1px solid #ccc;
+}
+
+textarea{
+min-height:80px;
+}
+
+button{
+margin-top:20px;
+padding:10px 25px;
+background:#3498db;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>Ficha de Gestão de Caso Social Hospitalar</header>
+
+<div class="container">
+
+<div class="section">
+<h2>1. Identificação do Paciente</h2>
+
+<div class="grid">
+
+<div>
+<label>Sexo</label>
+<select>
+<option>Masculino</option>
+<option>Feminino</option>
+<option>Outro</option>
+</select>
+</div>
+
+<div>
+<label>Faixa Etária</label>
+<select>
+<option>0 – 5 anos</option>
+<option>6 – 12 anos</option>
+<option>13 – 18 anos</option>
+<option>19 – 35 anos</option>
+<option>36 – 60 anos</option>
+<option>Mais de 60 anos</option>
+</select>
+</div>
+
+<div>
+<label>Estado Civil</label>
+<select>
+<option>Solteiro</option>
+<option>Casado</option>
+<option>União de facto</option>
+<option>Divorciado</option>
+<option>Viúvo</option>
+</select>
+</div>
+
+<div>
+<label>Nível de Escolaridade</label>
+<select>
+<option>Sem escolaridade</option>
+<option>Ensino primário</option>
+<option>Ensino secundário</option>
+<option>Ensino médio</option>
+<option>Ensino superior</option>
+</select>
+</div>
+
+</div>
+</div>
+
+
+<div class="section">
+<h2>2. Situação Económica</h2>
+
+<div class="grid">
+
+<div>
+<label>Fonte de Renda</label>
+<select>
+<option>Sem renda</option>
+<option>Trabalho informal</option>
+<option>Trabalho formal</option>
+<option>Subsídio social</option>
+<option>Apoio familiar</option>
+<option>Outra</option>
+</select>
+</div>
+
+<div>
+<label>Renda Mensal Familiar</label>
+<select>
+<option>Sem renda</option>
+<option>Até 50.000 Kz</option>
+<option>50.000 – 100.000 Kz</option>
+<option>100.000 – 200.000 Kz</option>
+<option>Mais de 200.000 Kz</option>
+</select>
+</div>
+
+<div>
+<label>Situação Laboral</label>
+<select>
+<option>Desempregado</option>
+<option>Trabalhador informal</option>
+<option>Empregado formal</option>
+<option>Estudante</option>
+<option>Aposentado</option>
+</select>
+</div>
+
+</div>
+
+</div>
+
+
+<div class="section">
+<h2>3. Condições de Habitação</h2>
+
+<div class="grid">
+
+<div>
+<label>Tipo de Habitação</label>
+<select>
+<option>Casa própria</option>
+<option>Casa arrendada</option>
+<option>Casa cedida</option>
+<option>Habitação improvisada</option>
+</select>
+</div>
+
+<div>
+<label>Condições da Habitação</label>
+<select>
+<option>Boa</option>
+<option>Regular</option>
+<option>Precária</option>
+</select>
+</div>
+
+<div>
+<label>Acesso à Água</label>
+<select>
+<option>Rede pública</option>
+<option>Chafariz</option>
+<option>Poço</option>
+<option>Sem acesso regular</option>
+</select>
+</div>
+
+<div>
+<label>Acesso à Energia</label>
+<select>
+<option>Rede elétrica</option>
+<option>Gerador</option>
+<option>Painel solar</option>
+<option>Sem eletricidade</option>
+</select>
+</div>
+
+</div>
+
+</div>
+
+
+<div class="section">
+<h2>4. Rede de Apoio Familiar</h2>
+
+<div class="grid">
+
+<div>
+<label>Apoio Familiar</label>
+<select>
+<option>Forte</option>
+<option>Moderado</option>
+<option>Fraco</option>
+<option>Inexistente</option>
+</select>
+</div>
+
+<div>
+<label>Cuidador Principal</label>
+<select>
+<option>Mãe</option>
+<option>Pai</option>
+<option>Avós</option>
+<option>Irmãos</option>
+<option>Outro familiar</option>
+<option>Sem cuidador</option>
+</select>
+</div>
+
+</div>
+
+</div>
+
+
+<div class="section">
+<h2>5. Acesso ao Tratamento</h2>
+
+<div class="grid">
+
+<div>
+<label>Distância ao Hospital</label>
+<select>
+<option>Menos de 5 km</option>
+<option>5 – 10 km</option>
+<option>10 – 20 km</option>
+<option>Mais de 20 km</option>
+</select>
+</div>
+
+<div>
+<label>Meio de Transporte</label>
+<select>
+<option>Transporte público</option>
+<option>Táxi</option>
+<option>Viatura própria</option>
+<option>A pé</option>
+<option>Outro</option>
+</select>
+</div>
+
+<div>
+<label>Dificuldades para consultas</label>
+<select>
+<option>Nenhuma</option>
+<option>Dificuldade financeira</option>
+<option>Dificuldade de transporte</option>
+<option>Problemas familiares</option>
+<option>Desconhecimento da importância do tratamento</option>
+</select>
+</div>
+
+</div>
+
+</div>
+
+
+<div class="section">
+
+<h2>6. Diagnóstico Social</h2>
+
+<textarea placeholder="Descreva a situação social do paciente"></textarea>
+
+</div>
+
+
+<div class="section">
+
+<h2>7. Plano de Intervenção</h2>
+
+<textarea placeholder="Descreva as ações sociais planejadas"></textarea>
+
+</div>
+
+
+<div class="section">
+
+<h2>8. Situação do Caso</h2>
+
+<select>
+<option>Em acompanhamento</option>
+<option>Estabilizado</option>
+<option>Encerrado</option>
+<option>Encaminhado para outra instituição</option>
+</select>
+
+</div>
+
+<button>Guardar Registo</button>
+
+</div>
+
+</body>
+</html>
